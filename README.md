@@ -247,7 +247,8 @@ function App() {
 export default App;
 ```
 ## OUTPUT
-
+![alt text](<calculator app 1-1.png>)
+![alt text](<calculator app 2.png>)
 
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
